@@ -30,7 +30,7 @@
 | 原始目录 | `Python/47HelloFastAPI` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonHelloFastAPI`](https://github.com/YuZhangWang/PythonHelloFastAPI) |
-| 配套博客 | [FastAPI 入门服务](https://yuzhang.wang/project-python-hello-fast-api/) |
+| 配套博客 | [FastAPI 入门服务](https://yuzhang.wang/300-python-hello-fast-api/) |
 
 ## 目录结构
 
@@ -132,7 +132,7 @@ async def HealthCheck() -> dict[str, str]:
 
 ## 相关文章
 
-- 博客文章：[FastAPI 入门服务](https://yuzhang.wang/project-python-hello-fast-api/)
+- 博客文章：[FastAPI 入门服务](https://yuzhang.wang/300-python-hello-fast-api/)
 - GitHub 仓库：[PythonHelloFastAPI](https://github.com/YuZhangWang/PythonHelloFastAPI)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
